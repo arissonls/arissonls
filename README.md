@@ -84,7 +84,7 @@ Fora do trabalho gosto de futebol, musculação, tecnologia e investimentos de l
 
 <div align="center">
 
-<a href="SEU_LINKEDIN">
+<a href="https://www.linkedin.com/in/arisson-leonardo-simon-61b246135/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
